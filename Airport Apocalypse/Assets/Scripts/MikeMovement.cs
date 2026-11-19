@@ -5,9 +5,12 @@ using UnityEngine;
 public class MikeMovement : MonoBehaviour
 {
     public float mobility;
+    public float maxSpeed;
     public float JumpHeight;
     public bool grounded;
     public Rigidbody rb;
+
+    public Looking camControls;
 
 
     // Start is called before the first frame update
@@ -19,33 +22,51 @@ public class MikeMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        rb.velocity = new Vector3(0f, rb.velocity.y ,0f);
         if (Input.GetKey(KeyCode.UpArrow) || Input.GetKey(KeyCode.W))
         {
-            rb.velocity = Vector3.forward*mobility;
+            // Adding rb.velocity after the multiplication will solve the gamebreaking launches
+            rb.velocity = (transform.forward) * mobility + rb.velocity;
         }
 
         if (Input.GetKey(KeyCode.DownArrow) || Input.GetKey(KeyCode.S))
         {
-            rb.velocity = Vector3.back * mobility;
+            rb.velocity = (transform.forward + rb.velocity) * -mobility;
         }
 
         if (Input.GetKey(KeyCode.LeftArrow) || Input.GetKey(KeyCode.A))
         {
-            rb.velocity = Vector3.left * mobility;
+            rb.velocity = (transform.right + rb.velocity) * -mobility;
         }
 
         if (Input.GetKey(KeyCode.RightArrow) || Input.GetKey(KeyCode.D))
         {
-            rb.velocity = Vector3.right * mobility;
+            rb.velocity = (transform.right + rb.velocity) * mobility;
+        }
+
+        Vector3 flatVelocity = new Vector3(rb.velocity.x, 0f, rb.velocity.z);
+        if(flatVelocity.magnitude > maxSpeed)
+        {
+            Vector3 clampedVelocity = flatVelocity.normalized * maxSpeed;
+            rb.velocity = new Vector3(clampedVelocity.x, rb.velocity.y, clampedVelocity.z);
         }
 
         if (Input.GetKeyDown(KeyCode.Space) && grounded)
         {
-            rb.velocity = new Vector3(rb.velocity.x, JumpHeight, rb.velocity.z);
+            rb.AddForce(Vector3.up * JumpHeight, ForceMode.Impulse);
+            //rb.velocity = new Vector3(rb.velocity.x, JumpHeight, rb.velocity.z);
             grounded = false;
         }
     }
+    private void LateUpdate()
+    {
+        float mouseX = Input.GetAxis("Mouse X") * camControls.mouseSensitivity * Time.deltaTime;
 
+        // Calculate pitch (up/down) and yaw (left/right)
+        camControls.yRotation += mouseX;
+
+        transform.localRotation = Quaternion.Euler(0f, camControls.yRotation, 0f);
+    }
     private void OnCollisionEnter(Collision collision)
     {
         if (collision.gameObject.CompareTag("Structure"))
