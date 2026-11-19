@@ -26,22 +26,22 @@ public class MikeMovement : MonoBehaviour
         if (Input.GetKey(KeyCode.UpArrow) || Input.GetKey(KeyCode.W))
         {
             // Adding rb.velocity after the multiplication will solve the gamebreaking launches
-            rb.velocity = (transform.forward) * mobility + rb.velocity;
+            rb.velocity = (transform.forward * mobility) + rb.velocity;
         }
 
         if (Input.GetKey(KeyCode.DownArrow) || Input.GetKey(KeyCode.S))
         {
-            rb.velocity = (transform.forward + rb.velocity) * -mobility;
+            rb.velocity = (transform.forward * -mobility) + rb.velocity;
         }
 
         if (Input.GetKey(KeyCode.LeftArrow) || Input.GetKey(KeyCode.A))
         {
-            rb.velocity = (transform.right + rb.velocity) * -mobility;
+            rb.velocity = (transform.right * -mobility) + rb.velocity;
         }
 
         if (Input.GetKey(KeyCode.RightArrow) || Input.GetKey(KeyCode.D))
         {
-            rb.velocity = (transform.right + rb.velocity) * mobility;
+            rb.velocity = (transform.right * mobility) + rb.velocity;
         }
 
         Vector3 flatVelocity = new Vector3(rb.velocity.x, 0f, rb.velocity.z);
