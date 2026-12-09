@@ -30,7 +30,7 @@ public class PopPistolBehaviour : MonoBehaviour
 
     public void FireMento()
     {
-        GameObject bullet = Instantiate(Mento, transform.position, Quaternion.identity);
+        GameObject bullet = Instantiate(Mento, transform.position, transform.rotation);
         //rb.addforce
     }
 
