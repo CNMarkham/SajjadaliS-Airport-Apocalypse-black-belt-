@@ -23,7 +23,7 @@ public class PopPistolBehaviour : MonoBehaviour
             FireMento();
 
             CanShoot = false;
-            Invoke("ReadyToFireAgain", 0.3f);
+            Invoke("ReadyToFireAgain", 0.21f);
 
         }
     }

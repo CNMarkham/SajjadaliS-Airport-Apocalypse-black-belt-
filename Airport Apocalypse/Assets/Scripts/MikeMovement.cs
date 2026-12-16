@@ -25,7 +25,7 @@ public class MikeMovement : MonoBehaviour
         rb.velocity = new Vector3(0f, rb.velocity.y ,0f);
         if (Input.GetKey(KeyCode.UpArrow) || Input.GetKey(KeyCode.W))
         {
-            // Adding rb.velocity after the multiplication will solve the gamebreaking launches
+            // solving gamebreaking launches
             rb.velocity = (transform.forward * mobility) + rb.velocity;
         }
 

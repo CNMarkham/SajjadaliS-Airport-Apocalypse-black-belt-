@@ -23,7 +23,7 @@ public class Looking : MonoBehaviour
     {
         float mouseY = Input.GetAxis("Mouse Y") * mouseSensitivity * Time.deltaTime;
 
-        // Calculate pitch (up/down) and yaw (left/right)
+        // calculates da rotation
         xRotation -= mouseY;
 
         xRotation = Mathf.Clamp(xRotation, minPitch, maxPitch);
