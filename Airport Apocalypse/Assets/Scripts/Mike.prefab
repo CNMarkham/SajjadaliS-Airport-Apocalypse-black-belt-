@@ -560,6 +560,7 @@ Transform:
   - {fileID: 5717893926973005464}
   - {fileID: 2994145918823397229}
   - {fileID: 280378563343526774}
+  - {fileID: 7412053424707850870}
   m_Father: {fileID: 6269452656475339474}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &2348748988336419589
@@ -712,6 +713,84 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1001 &4594772455609629421
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 9221783878063716603}
+    m_Modifications:
+    - target: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.40530136
+      objectReference: {fileID: 0}
+    - target: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.40530136
+      objectReference: {fileID: 0}
+    - target: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.40530136
+      objectReference: {fileID: 0}
+    - target: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.30215782
+      objectReference: {fileID: 0}
+    - target: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.45000014
+      objectReference: {fileID: 0}
+    - target: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.4420168
+      objectReference: {fileID: 0}
+    - target: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8295475901758562674, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_Name
+      value: VolaMix Soda
+      objectReference: {fileID: 0}
+    - target: {fileID: 8295475901758562674, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+--- !u!4 &7412053424707850870 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6421867424428173467, guid: 221eec6728dade7448bbc01bcec22536, type: 3}
+  m_PrefabInstance: {fileID: 4594772455609629421}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &6555856449065976813
 PrefabInstance:
   m_ObjectHideFlags: 0

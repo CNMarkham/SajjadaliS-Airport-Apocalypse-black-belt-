@@ -9,6 +9,8 @@ public class MikeMovement : MonoBehaviour
     public float JumpHeight;
     public bool grounded;
     public Rigidbody rb;
+    public float MikeMaxHP;
+    public float MikeHP;s
 
     public Looking camControls;
 
@@ -16,7 +18,7 @@ public class MikeMovement : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        
+        MikeHP = MikeMaxHP;
     }
 
     // Update is called once per frame
@@ -74,4 +76,6 @@ public class MikeMovement : MonoBehaviour
             grounded = true;
         }
     }
+
+
 }

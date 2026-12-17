@@ -3,7 +3,10 @@ guid: 5ff808ea85c197649b0aadb0b2cc7145
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2
-  defaultReferences: []
+  defaultReferences:
+  - agent: {instanceID: 0}
+  - Mike: {instanceID: 0}
+  - Player: {fileID: 231477106430231896, guid: d4f35ce4767d15f4c9daba22f08340b1, type: 3}
   executionOrder: 0
   icon: {instanceID: 0}
   userData: 

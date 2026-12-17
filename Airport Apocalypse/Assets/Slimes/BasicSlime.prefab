@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 2296699783991595023}
   - component: {fileID: 3642903174409675748}
   - component: {fileID: 1085925777172134165}
+  - component: {fileID: 1740730607641440773}
   m_Layer: 6
   m_Name: BasicSlime
   m_TagString: Untagged
@@ -69,6 +70,30 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   agent: {fileID: 3642903174409675748}
+  Mike: {fileID: 0}
+  MaxHP: 20
+  HP: 0
+--- !u!135 &1740730607641440773
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1198546803772605735}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 4.369219
+  m_Center: {x: 0, y: 4.8947783, z: 0}
 --- !u!1 &3964386190411546418
 GameObject:
   m_ObjectHideFlags: 0
@@ -80,7 +105,6 @@ GameObject:
   - component: {fileID: 7256441360984896951}
   - component: {fileID: 2577451938319094148}
   - component: {fileID: 982283444411810008}
-  - component: {fileID: 1782997048374276668}
   m_Layer: 6
   m_Name: Sphere
   m_TagString: Untagged
@@ -153,24 +177,3 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!135 &1782997048374276668
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3964386190411546418}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
